@@ -107,6 +107,7 @@ export const ContentsPage: React.FC = () => {
                         </ul>
                     </div>
 
+                    <div className={styles.category_grid}>
                     {categories.map((category) => (
                         <div key={category.id} id={category.id} className={styles.block}>
                             <div className={styles.block_header}>
@@ -131,6 +132,7 @@ export const ContentsPage: React.FC = () => {
                             </div>
                         </div>
                     ))}
+                    </div>
                 </section>
             </div>
         </div>

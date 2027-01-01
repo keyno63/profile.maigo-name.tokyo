@@ -3,7 +3,7 @@ import Icons from "@/features/about/components/profile/Icons";
 
 export const Profile = () => {
     return (
-        <section>
+        <section className={styles.hero}>
             <div className={styles.profile}>
                 <Icons/>
                 <div className={styles.profile_contents}>

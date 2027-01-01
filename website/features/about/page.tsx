@@ -32,7 +32,7 @@ export const AboutPage: React.FC = () => {
                 </section>
                 <CarrierHistory/>
                 <SkillSet/>
-                <section className={styles.now_section}>
+                <section className={styles.writing}>
                     <h2 className={styles.section_title}>OSS &amp; Writing</h2>
                     <p>個人ではScalaを継続的に使用し、OSSへの貢献にも取り組んでいます。公開コードや技術記事から、実装や関心領域をご覧いただけます。</p>
                     <div className={styles.activity_links}>

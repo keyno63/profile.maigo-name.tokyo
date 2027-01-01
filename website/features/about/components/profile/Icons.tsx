@@ -1,3 +1,4 @@
+import styles from "../../styles.module.css";
 import GitHubIcon from '@mui/icons-material/GitHub'
 import XIcon from '@mui/icons-material/X';
 import BookIcon from '@mui/icons-material/Book';
@@ -6,7 +7,7 @@ import SvgIcon from '@mui/material/SvgIcon';
 export default function Icons() {
     return (
         <div>
-            <div className={undefined}>
+            <div className={styles.social_profile}>
                 <img
                     src="/icon.jpg"
                     alt="名前迷子のプロフィール画像"

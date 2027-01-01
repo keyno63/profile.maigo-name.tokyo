@@ -28,7 +28,8 @@
 
 .inner {
   max-width: 48rem; /* ~ max-w-3xl */
-  margin: 1rem auto; /* m-4 with horizontal centering */
+  margin: 1rem auto;
+  width: calc(100% - 2rem); /* m-4 with horizontal centering */
 }
 
 .card {
@@ -72,7 +73,7 @@
 .acceptButton {
   padding: 0.5rem 0.75rem; /* py-2 px-3 */
   border-radius: 0.5rem; /* rounded-lg */
-  background-color: #059669; /* emerald-600 */
+  background-color: #01714b; /* emerald-600 */
   color: #ffffff; /* text-white */
   font-size: 0.875rem; /* text-sm */
   line-height: 1.25rem;
