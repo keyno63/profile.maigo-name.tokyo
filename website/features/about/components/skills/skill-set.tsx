@@ -11,7 +11,7 @@ function SkillList({skills}: {skills: Skill[]}) {
 
 export default function SkillSet() {
     return (
-        <section className={styles.skill}>
+        <section>
             <h2 className={styles.section_title}>Skills &amp; Experience</h2>
             <p>業務のバックエンド開発ではJava・Go、個人開発・OSSではScalaを使用しています。</p>
             <div className={styles.skills_container}>

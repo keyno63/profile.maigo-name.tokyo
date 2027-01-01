@@ -4,7 +4,7 @@ import styles from "@/features/about/styles.module.css"
 
 export default function CarrierHistory() {
     return (
-        <section className={styles.history}>
+        <section>
             <h2 className={styles.history_title}>Career</h2>
             {carriers.map((carrier) => (
                     <HistoryElement
