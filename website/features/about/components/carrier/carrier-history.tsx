@@ -9,6 +9,7 @@ export default function CarrierHistory() {
             {carriers.map((carrier) => (
                     <HistoryElement
                         key={`${carrier.start}-${carrier.name}`}
+                        role={carrier.role}
                         name={carrier.name}
                         start={carrier.start}
                         descriptions={carrier.descriptions}/>

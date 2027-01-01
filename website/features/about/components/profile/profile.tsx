@@ -7,7 +7,8 @@ export const Profile = () => {
             <div className={styles.profile}>
                 <Icons/>
                 <div className={styles.profile_contents}>
-                    <h2 className={styles.section_title}>Profile</h2>
+                    <p className={styles.eyebrow}>BACKEND / SOFTWARE ENGINEER</p>
+                    <h2 className={styles.profile_title}>音声通信から、Web・広告システムへ。</h2>
                     <p className={styles.content_}>
                         名前迷子 / keyno63。サーバーサイドを中心に開発しているソフトウェアエンジニアです。
                     </p>
@@ -18,7 +19,7 @@ export const Profile = () => {
                         個人ではScalaを使った開発やOSSへの貢献、Webサイト・Androidアプリの制作に取り組んでいます。
                     </p>
                     <p className={styles.content_}>
-                        データを分析し、その結果から仮説を立てて検証することに関心があります。
+                        2014年からソフトウェア開発に従事。5人程度のプロジェクトで複数回の開発リードを経験し、仕様検討・設計・開発や関係者との調整を担当してきました。
                     </p>
                 </div>
             </div>

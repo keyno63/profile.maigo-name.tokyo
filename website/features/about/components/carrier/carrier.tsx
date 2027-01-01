@@ -1,19 +1,15 @@
 export type Carrier = {
     name: string
     start: string
+    role: string
     descriptions?: string[]
-}
-
-type Details = {
-    project: string
-    description: string
-    skills?: string[]
 }
 
 export const carriers: Carrier[] = [
     {
         name: "Webサービス企業",
-        start: "2019/03〜現在",
+        start: "2019年3月〜現在",
+        role: "バックエンドエンジニア",
         descriptions: [
             "サーバーサイド・バックエンドエンジニアとして、Webサービスの開発に従事",
             "ポータルサイトのアプリ向けバックエンドを担当",
@@ -23,7 +19,8 @@ export const carriers: Carrier[] = [
     },
     {
         name: "通信キャリア向け音声・IP通信インフラソリューション企業",
-        start: "2014/04〜2019/02",
+        start: "2014年4月〜2019年2月",
+        role: "ソフトウェア開発 / 開発リード",
         descriptions: [
             "ソフトウェア開発者としてSIP・VoIP製品を開発",
             "C5スイッチ（IP電話交換機）、SBC（IP通話システムのゲートウェイ）、通話録音システムの設計・開発・検証に従事",
@@ -35,7 +32,8 @@ export const carriers: Carrier[] = [
     },
     {
         name: "大阪府立大学・大学院（現・大阪公立大学）",
-        start: "2008/04〜2014/03",
+        start: "2008年4月〜2014年3月",
+        role: "学歴 / 物性物理学（実験）",
         descriptions: [
             "大学・大学院で物性物理学の実験を専攻"
         ]
